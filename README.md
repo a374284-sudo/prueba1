@@ -5,7 +5,8 @@
 |10:24 PM| Se ha autenticado `git` de **HP** con `gh` del repositorio de la cuenta a374284@uach.mx .|
 |10:28 PM|Se agrego **más color** con tipado de markdown.|
 |10:40 PM|Se agregan *cursivas*.|
-|10:44 PM|Se agregan bloques de codigo: ```C
+|10:44 PM|Se agregan bloques de codigo:|\ 
+```C
 #include <stdio.h>
 
 int main()
