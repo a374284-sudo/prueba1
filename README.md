@@ -1,5 +1,5 @@
 # prueba1
-IAGENERATE
 
-
-Esto fue escrito en laptop HP a las 10:03 PM 16/12/2026
+|Fecha|Detalles|
+|-|-|
+|10:24 PM| se ha autenticado git de HP con gh del repositorio de la cuenta a374284@uach.mx|
