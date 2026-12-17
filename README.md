@@ -9,7 +9,7 @@
 |10:44 PM|Se agregan bloques de codigo:| 
 |10:56 PM|Se agregan subtitulos.|
 |10:58 PM|Se agregan **citas**.|
- > **bloque de codigo**
+ - **bloque de codigo**
 ```C
 #include <stdio.h>
 
