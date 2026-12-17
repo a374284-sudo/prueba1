@@ -8,6 +8,8 @@
 |10:40 PM|Se agregan *cursivas*.|
 |10:44 PM|Se agregan bloques de codigo:| 
 |10:56 PM|Se agregan subtitulos.|
+|10:58 PM|Se agregan barras separadoras.|
+---
 ```C
 #include <stdio.h>
 
@@ -17,3 +19,4 @@ int main()
 	return 0;
 }
 ``` 
+---
